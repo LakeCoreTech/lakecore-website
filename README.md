@@ -1,15 +1,20 @@
-# LakeCore Website Final Launch Package
+# LakeCore Website V2 — Update 01
 
-This package includes the final LakeCore website update with Gumroad purchase links, License Agreement page, Refund Policy page, footer legal links, and the finalized Buy Now page.
+First local-design review. Base: the supplied website archive at commit dc573ec.
 
-## Gumroad URLs configured
+Review Home and the shared menu first. Platform, Capabilities, Architecture, Why LakeCore
+and Roadmap are draft shells pending the current approved content. Contact Us uses
+the existing contact email. Previous licence and refund policy text is retained for existing customers.
+The individual product catalogue, pricing and purchase links are retired from this V2 package.
+The original logo, existing hero illustration and custom domain CNAME are unchanged.
+Google Analytics uses the existing measurement ID only on lakecore.com.au and www.lakecore.com.au.
 
-- LakeCore Runtime Bundle: https://lakecore.gumroad.com/l/lakecore-runtime-bundle
-- LakeCore Sync Bundle: https://lakecore.gumroad.com/l/lakecore-sync-bundle
-- LakeCore Deploy Bundle: https://lakecore.gumroad.com/l/lakecore-deploy-bundle
-- LakeCore Foundation Bundle: https://lakecore.gumroad.com/l/lakecore-foundation-bundle
+## Run locally
 
-## Legal pages
+From the root of your local website-v2 clone:
 
-- license.html
-- refund-policy.html
+    python -m http.server 8080 --bind 127.0.0.1
+
+Open http://127.0.0.1:8080/ and stop with Ctrl+C.
+
+Do not merge to main or change GitHub Pages settings before design and content approval.
